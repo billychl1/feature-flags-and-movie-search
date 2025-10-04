@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+
+app:
+  flags:
+    bootstrap-url: ${FLAGS_BOOTSTRAP_URL:http://localhost:8081/flags}
+  omdb:
+    api-key: ${OMDB_API_KEY:demo}
+    base-url: ${OMDB_BASE_URL:https://www.omdbapi.com}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true

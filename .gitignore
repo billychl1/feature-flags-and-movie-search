@@ -1,0 +1,31 @@
+# ---- General ----
+.DS_Store
+.env
+*.log
+
+# ---- Maven / Java ----
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# ---- Node / Frontend ----
+**/node_modules/
+**/dist/
+**/.vite/
+
+# ---- IDE / Editor ----
+.idea/
+.vscode/
+*.iml
+
+# ---- Coverage / Reports ----
+**/surefire-reports/
+coverage/
+
+# ---- Docker artifacts (if any local build output) ----
+**/tmp-docker-build/
+
+# ---- Misc ----
+# Exclude generated test annotation dirs
+**/generated-test-sources/
+**/generated-sources/
